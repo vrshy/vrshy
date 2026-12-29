@@ -16,7 +16,8 @@
 ## 🪼 About Me
 
 - 🎓 Electrical & Electronics Engineering Graduate
-- 🐍 Python | SQL | Power BI
+- 🐍 Python | SQL | Power BI | Excel (VBA)
+- ☀️ Interested in energy and solar data: inverter performance, losses and SCADA basics
 - 📊 Data Analytics & Visualization
 - 🤖 Machine Learning | NLP | Generative AI
 - 🌱 Currently learning and building projects in Data Science & GenAI
@@ -40,6 +41,10 @@
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![DAX](https://img.shields.io/badge/DAX-F2C811?style=for-the-badge)
+![VBA](https://img.shields.io/badge/Excel_VBA-217346?style=for-the-badge)
+![Power Apps](https://img.shields.io/badge/Power_Apps-742774?style=for-the-badge)
+![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
@@ -50,14 +55,19 @@
 
 ---
 
-## 🚀 Projects
+## 🚀 Featured Projects
 
 | Project | What I did | Tools |
 |---|---|---|
-| **[EV Battery Health Predictor](https://github.com/vrshy/EV-Battery-Health)** · [Live app](https://ev-battery-health-rxtyr4kezt79ceafe8jdw6.streamlit.app/) | Predicted a battery's capacity, State of Health and Remaining Useful Life from one discharge cycle of NASA data (4 batteries, 636 cycles). Found that predicting capacity first, instead of SOH directly, cut the error on an unseen battery from 1.88 to 0.87 SOH points. Explained the model with SHAP and deployed it as a Streamlit app. | Python, XGBoost, SHAP, Streamlit |
-| **[Employee Attrition Analysis](https://github.com/vrshy/attrition)** | Cleaned 49,653 HR records into 6,284 employees. Found that retirement is the biggest reason people leave (59.6% of exits), Customer Service has the real resignation problem (179 of 385 resignations), and 100 of 215 layoffs came from just three locations. Built a 3-page interactive dashboard. | Python, Pandas, SQL, Power BI, DAX |
-| **[BlinkIT Grocery Sales Dashboard](https://github.com/vrshy/blinkit-sales-dashboard)** | Power BI dashboard on grocery sales performance, with the data, screenshots and `.pbix` file included. | Power BI |
-| **[Titanic Data Cleaning](https://github.com/vrshy/TITANIC)** | Cleaned 1,309 passenger records: handled missing values, split names into title and surname, built a family-size feature. | Python, Pandas |
+| **[Solar Power Generation Analysis](https://github.com/vrshy/Solar-Power-Generation-Analysis)** | Analysed 34 days of public data from 44 solar inverters. Estimated 1,172 MWh lost against peer inverters, about 88% of it in one plant. | Python, SQL, Power BI, Excel VBA |
+| **[Olist Delivery & Revenue Analytics](https://github.com/vrshy/Olist-Revenue-Analysis)** | Traced late e-commerce deliveries to carrier transit time, with Rio de Janeiro hit hardest (89,852 delivered orders). | SQL, Python, Power BI |
+| **[Loan Default Risk Analysis](https://github.com/vrshy/Loan-Default-Risk-Analysis)** | Studied about 150K borrowers to find the strongest default signals and built a model to rank borrowers by risk. | SQL, Python, XGBoost, Power BI |
+| **[EV Battery Health Predictor](https://github.com/vrshy/EV-Battery-Health)** · [Live app](https://ev-battery-health-rxtyr4kezt79ceafe8jdw6.streamlit.app/) | Predicted battery capacity, health and remaining life from NASA data (636 cycles). Cut error on an unseen battery from 1.88 to 0.87 SOH points. | Python, XGBoost, SHAP, Streamlit |
+| **[Employee Attrition Analysis](https://github.com/vrshy/Employee-Attrition-Analysis)** | Analysed 6,284 employees over 10 years. Retirement was the top exit reason (59.6%); Customer Service had the most resignations. | Python, SQL, Power BI |
+| **[Payment Success Rate Analysis](https://github.com/vrshy/Payments-Success-Rate-Analysis)** | Found payment success dips and traced them to root causes, using synthetic data with planted failures. | SQL, Python, Power BI |
+| **[Equipment Issue Tracker](https://github.com/vrshy/Equipment-Issue-Tracker)** | Built an app, a manually triggered approval flow and a 4-page report on sample data. | Power Apps, Power Automate, Power BI |
+
+**More:** [Sourcing MIS Dashboard](https://github.com/vrshy/Sourcing-MIS-Dashboard) (Excel, made-up data) · [BlinkIT Sales](https://github.com/vrshy/Blinkit-Sales-Dashboard) · [Weather Dashboard](https://github.com/vrshy/Weather-Dashboard-PowerBI) · [V2X Traffic](https://github.com/vrshy/V2X-Smart-Traffic-Co-Ordination-System) · [Titanic Cleaning](https://github.com/vrshy/Titanic)
 
 ---
 
@@ -86,6 +96,6 @@ I love chatting about **data projects, learning resources, and entry-level oppor
 Hiring for a Data Analyst / Junior Data Scientist role? I'd love to hear from you!
 
 - 💼 **LinkedIn:** [linkedin.com/in/varshiganesan](https://www.linkedin.com/in/varshiganesan)
-- 🔋 **Latest project:** [EV Battery Health Predictor](https://ev-battery-health-rxtyr4kezt79ceafe8jdw6.streamlit.app/)
+- ☀️ **Highlight project:** [Solar Power Generation Analysis](https://github.com/vrshy/Solar-Power-Generation-Analysis)
 
 <p align="center"><i>Thanks for stopping by! ⭐</i></p>
